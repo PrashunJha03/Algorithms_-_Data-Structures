@@ -1,0 +1,18 @@
+package MethodTest.java;
+
+public class Reverse {
+
+	public static void main(String[] args) {
+		int num =123;
+		int total =0;
+		while(num>0) {
+			int q =num/10;
+			int r = q%10;
+			num =q;
+			 total = total + r;
+			 System.out.println(total);
+		}
+		
+	}
+
+}

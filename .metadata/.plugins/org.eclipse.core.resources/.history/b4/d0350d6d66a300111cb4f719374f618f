@@ -1,0 +1,17 @@
+package MethodTest.java;
+import java.util.*;
+
+public class Reverse {
+	static int rev(int a) {
+		int  q =a/10;
+		int rem = a%10;
+		a =q;
+		return rem;
+	}
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		System.out.println(rev(a));
+}
+}
+		

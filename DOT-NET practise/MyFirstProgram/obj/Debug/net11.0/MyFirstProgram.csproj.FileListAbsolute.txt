@@ -1,0 +1,16 @@
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\obj\Debug\net11.0\MyFirstProgram.GeneratedMSBuildEditorConfig.editorconfig
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\obj\Debug\net11.0\MyFirstProgram.AssemblyInfoInputs.cache
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\obj\Debug\net11.0\MyFirstProgram.AssemblyInfo.cs
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\obj\Debug\net11.0\MyFirstProgram.csproj.CoreCompileInputs.cache
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\bin\Debug\net11.0\MyFirstProgram.exe
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\bin\Debug\net11.0\MyFirstProgram.deps.json
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\bin\Debug\net11.0\MyFirstProgram.runtimeconfig.json
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\bin\Debug\net11.0\MyFirstProgram.runtimeconfig.dev.json
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\bin\Debug\net11.0\MyFirstProgram.dll
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\bin\Debug\net11.0\MyFirstProgram.pdb
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\obj\Debug\net11.0\MyFirstProgram.dll
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\obj\Debug\net11.0\refint\MyFirstProgram.dll
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\obj\Debug\net11.0\MyFirstProgram.pdb
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\obj\Debug\net11.0\MyFirstProgram.genruntimeconfig.cache
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\obj\Debug\net11.0\ref\MyFirstProgram.dll
+D:\DAC\Practise_August26\DOT-NET practise\MyFirstProgram\obj\Debug\net11.0\MyFirstP.E5C2FA9C.Up2Date

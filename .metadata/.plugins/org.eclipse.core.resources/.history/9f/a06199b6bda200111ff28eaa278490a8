@@ -1,0 +1,25 @@
+package MethodTest.java;
+import java.util.*;
+
+public class MethodTest {
+	
+	public  static void evenOdd()
+	{
+		
+		int input=2;
+		System.out.println("Enter a value:");
+		if(input%2==0)
+		{
+			System.out.println("Even Number");
+		}
+		else
+		{
+			System.out.println("number id ODd");
+		}
+		
+	}
+
+	public static void main(String[] args) {
+		evenOdd();
+		}
+	}

@@ -1,0 +1,32 @@
+package MethodTest.java;
+import java.util.*;
+
+import javax.print.attribute.SetOfIntegerSyntax;
+
+public class DiscountCalculation {
+	
+	public static void calculateFinalPrice(int p) {
+		double discount;
+		double finalprice;
+		int discountamt;
+		if(p>=10000)
+		{
+			discountamt=20/100*10000;
+			finalprice = p - discountamt;
+		}
+		
+	}
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the price :");
+		int price =  sc.nextInt();
+		System.out.println("Enter the Product ID :");
+		int prodid =  sc.nextInt();
+		System.out.println("Enter the Product name:");
+		String productname =  sc.nextLine();
+		calculateFinalPrice(price);
+
+	}
+
+}

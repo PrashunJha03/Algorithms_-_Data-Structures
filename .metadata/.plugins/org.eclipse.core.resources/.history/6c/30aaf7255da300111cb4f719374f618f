@@ -1,0 +1,21 @@
+package MethodTest.java;
+import java.util.*;
+public class Voting {
+
+	static boolean eligible(int age) {
+		if(age>18) {
+			return true;
+		}
+		return false;
+	}
+	
+	public static void main(String[] args) {
+		Scanner s  = new Scanner(System.in);
+		int age = s.nextInt();
+		System.out.println(eligible(age));
+		
+		s.close();
+
+	}
+
+}

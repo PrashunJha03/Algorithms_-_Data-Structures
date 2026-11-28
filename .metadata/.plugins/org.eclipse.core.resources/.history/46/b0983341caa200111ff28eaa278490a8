@@ -1,0 +1,30 @@
+package MethodTest.java;
+import java.util.*;
+
+
+public class DiscountCalculation {
+	
+	public static double calculateFinalPrice(double p) {
+		double discount;
+		double finalPrice;
+		if(p>=10000)
+		{
+			discount=p * 20/100;
+		}
+		finalPrice = p - discount;
+		return finalPrice;
+	}
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the price :");
+		double price =  sc.nextDouble();
+		System.out.println("Enter the Product ID :");
+		int prodid =  sc.nextInt();
+		System.out.println("Enter the Product name:");
+		String productname =  sc.next();
+		double finalPrice = calculateFinalPrice(price);
+
+	}
+
+}
