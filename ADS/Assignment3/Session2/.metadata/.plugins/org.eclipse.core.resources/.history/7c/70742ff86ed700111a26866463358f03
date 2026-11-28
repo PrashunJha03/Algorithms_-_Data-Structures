@@ -1,0 +1,85 @@
+
+package task2;
+
+import java.util.Arrays;
+
+public class FibonacciTracker {
+
+    private int naiveCalls = 0;
+    private int memoCalls = 0;
+    private int[] memo;
+
+    /**
+     * Naive recursive Fibonacci
+     * Time Complexity: O(2^n)
+     */
+
+    public int fibNaive(int n) {
+
+        // Count every function invocation
+        naiveCalls++;
+
+        // Base Case
+        if (n <= 1) {
+            return n;
+        }
+
+        // Recursive Step
+        return fibNaive(n - 1) + fibNaive(n - 2);
+    }
+
+    /**
+     * Top-Down Memoized Fibonacci
+     * Time Complexity: O(n)
+     */
+
+    public int fibMemo(int n) {
+
+        // Initialize memoization array
+        memo = new int[n + 1];
+
+        Arrays.fill(memo, -1);
+
+        memoCalls = 0;
+
+        return fibMemoHelper(n);
+    }
+
+    // Recursive helper method
+    private int fibMemoHelper(int n) {
+
+        // Count every function invocation
+        memoCalls++;
+
+        // Base Case
+        if (n <= 1) {
+            return n;
+        }
+
+        // Cache Hit
+        if (memo[n] != -1) {
+            return memo[n];
+        }
+
+        // Recursive Step: Calculate and store result
+        memo[n] = fibMemoHelper(n - 1)
+                + fibMemoHelper(n - 2);
+
+        return memo[n];
+    }
+
+    // Return naive recursive calls
+    public int getNaiveCalls() {
+        return naiveCalls;
+    }
+
+    // Return memoized recursive calls
+    public int getMemoCalls() {
+        return memoCalls;
+    }
+
+    // Reset naive call counter
+    public void resetNaiveCalls() {
+        naiveCalls = 0;
+    }
+}

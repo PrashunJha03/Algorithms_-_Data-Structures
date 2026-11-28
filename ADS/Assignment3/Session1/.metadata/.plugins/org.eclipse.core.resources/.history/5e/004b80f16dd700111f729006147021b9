@@ -1,0 +1,107 @@
+
+package task2;
+
+public class CircularLinkedList {
+
+    // Node class
+    static class Node {
+        int data;
+        Node next;
+
+        Node(int data) {
+            this.data = data;
+            this.next = null;
+        }
+    }
+
+    private Node head = null;
+    private Node tail = null;
+
+    // Insert at the end - O(1)
+    public void add(int data) {
+
+        Node newNode = new Node(data);
+
+        // If list is empty
+        if (head == null) {
+            head = newNode;
+            tail = newNode;
+            newNode.next = head;
+        } else {
+            tail.next = newNode;
+            tail = newNode;
+            tail.next = head;
+        }
+    }
+
+    // Delete a node by value - O(n)
+    public boolean delete(int data) {
+
+        // Case 1: Empty list
+        if (head == null) {
+            return false;
+        }
+
+        Node current = head;
+        Node previous = tail;
+
+        // Search for the node
+        do {
+            if (current.data == data) {
+
+                // Case 2: Only one node
+                if (head == tail) {
+                    head = null;
+                    tail = null;
+                }
+
+                // Case 3: Delete head
+                else if (current == head) {
+                    head = head.next;
+                    tail.next = head;
+                }
+
+                // Case 4: Delete tail
+                else if (current == tail) {
+                    previous.next = head;
+                    tail = previous;
+                }
+
+                // Case 5: Delete middle node
+                else {
+                    previous.next = current.next;
+                }
+
+                return true;
+            }
+
+            previous = current;
+            current = current.next;
+
+        } while (current != head);
+
+        // Node not found
+        return false;
+    }
+
+    // Display circular linked list
+    public void display() {
+
+        if (head == null) {
+            System.out.println("Circular List: (empty)");
+            return;
+        }
+
+        System.out.print("Circular List: ");
+
+        Node current = head;
+
+        do {
+            System.out.print(current.data + " -> ");
+            current = current.next;
+
+        } while (current != head);
+
+        System.out.println("(head: " + head.data + ")");
+    }
+}

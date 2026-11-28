@@ -1,0 +1,118 @@
+
+package task2;
+
+public class StudentWaitingList {
+
+    // Nested Node class
+    private static class Node {
+        int rollNo;
+        String name;
+        Node next;
+
+        Node(int rollNo, String name) {
+            this.rollNo = rollNo;
+            this.name = name;
+            this.next = null;
+        }
+    }
+
+    private Node head;
+    private Node tail;
+    private int size;
+
+    // Add student at the beginning - O(1)
+    public void addFirst(int rollNo, String name) {
+        Node newNode = new Node(rollNo, name);
+
+        if (head == null) {
+            head = newNode;
+            tail = newNode;
+        } else {
+            newNode.next = head;
+            head = newNode;
+        }
+
+        size++;
+    }
+
+    // Add student at the end - O(1)
+    public void addLast(int rollNo, String name) {
+        Node newNode = new Node(rollNo, name);
+
+        if (head == null) {
+            head = newNode;
+            tail = newNode;
+        } else {
+            tail.next = newNode;
+            tail = newNode;
+        }
+
+        size++;
+    }
+
+    // Remove student using roll number
+    public boolean removeByRollNo(int rollNo) {
+
+        if (head == null) {
+            return false;
+        }
+
+        // Case 1: Remove the first node
+        if (head.rollNo == rollNo) {
+            head = head.next;
+            size--;
+
+            if (head == null) {
+                tail = null;
+            }
+
+            return true;
+        }
+
+        // Case 2: Remove middle or last node
+        Node current = head;
+
+        while (current.next != null) {
+
+            if (current.next.rollNo == rollNo) {
+
+                Node nodeToRemove = current.next;
+
+                current.next = nodeToRemove.next;
+
+                // Update tail if last node is removed
+                if (nodeToRemove == tail) {
+                    tail = current;
+                }
+
+                size--;
+
+                return true;
+            }
+
+            current = current.next;
+        }
+
+        // Student not found
+        return false;
+    }
+
+    // Display all students
+    public void display() {
+        Node current = head;
+
+        while (current != null) {
+            System.out.print("[" + current.rollNo +
+                             ": " + current.name + "] -> ");
+
+            current = current.next;
+        }
+
+        System.out.println("null");
+    }
+
+    // Return total number of students
+    public int size() {
+        return size;
+    }
+}

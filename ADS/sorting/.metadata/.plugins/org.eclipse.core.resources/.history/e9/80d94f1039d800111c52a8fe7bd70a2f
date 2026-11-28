@@ -1,0 +1,20 @@
+package co.utils;
+
+import java.util.Scanner;
+
+public class Putil {
+		
+		public static void print(String msg) {
+			System.out.println(msg);
+		}
+		
+		public static void printf(String msg, Object...args) {
+			System.out.printf(msg, args);
+		}	
+		@SuppressWarnings("resource")
+		public static int readInt(String msg) {
+			System.out.print(msg);
+			Scanner sc = new Scanner(System.in);
+			return sc.nextInt();
+		}
+}

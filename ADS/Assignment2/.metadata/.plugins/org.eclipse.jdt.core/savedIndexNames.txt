@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+D:\DAC\Practise_August26\ADS\Assignment2\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+99087389.index
+2632885671.index

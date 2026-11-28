@@ -1,0 +1,5 @@
+package AuditRegistryADT;
+
+public interface AuditRegistryADT {
+
+}

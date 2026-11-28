@@ -1,0 +1,5 @@
+package AuditRegistryADT;
+
+public class AuditLogBuffer implements AuditRegistryADT<E> {
+
+}

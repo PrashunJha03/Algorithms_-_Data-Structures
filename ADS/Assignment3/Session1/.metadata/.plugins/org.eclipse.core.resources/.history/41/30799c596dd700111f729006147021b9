@@ -1,0 +1,41 @@
+package task1;
+
+public class Task1Driver {
+
+    public static void main(String[] args) {
+
+        System.out.println("=== TASK 1: DOUBLY LINKED LIST ===");
+
+        DoublyLinkedList dll = new DoublyLinkedList();
+
+        // Insert elements at the end
+        dll.addLast(20);
+        dll.addLast(30);
+
+        // Insert at the beginning
+        dll.addFirst(10);
+
+        // Insert another element at the end
+        dll.addLast(40);
+
+        // Display in both directions
+        dll.displayForward();
+        dll.displayBackward();
+
+        // Delete middle node
+        System.out.println("Deleting 20: " + dll.delete(20));
+
+        dll.displayForward();
+        dll.displayBackward();
+
+        // Delete head node
+        System.out.println("Deleting 10 (head): " + dll.delete(10));
+
+        dll.displayForward();
+
+        // Delete tail node
+        System.out.println("Deleting 40 (tail): " + dll.delete(40));
+
+        dll.displayForward();
+    }
+}
