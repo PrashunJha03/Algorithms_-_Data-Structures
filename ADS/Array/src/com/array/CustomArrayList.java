@@ -24,7 +24,6 @@ public class CustomArrayList<T> implements ListADT<T> {
 			System.arraycopy(elements, 0, newElements, 0, elements.length);
 			elements = newElements;
 		}
-		
 	}
 
 	@Override
@@ -53,7 +52,6 @@ public class CustomArrayList<T> implements ListADT<T> {
 		elements[index] = data;
 		size++;
 	}
-
 	
 	@SuppressWarnings("unchecked")
 	@Override
@@ -97,7 +95,6 @@ public class CustomArrayList<T> implements ListADT<T> {
 	@Override
 	public void clear() {
 		// TODO Auto-generated method stub
-		
 	}
 
 	@Override
@@ -105,7 +102,5 @@ public class CustomArrayList<T> implements ListADT<T> {
 		// TODO Auto-generated method stub
 		return 0;
 	}
-
-	
 
 }
