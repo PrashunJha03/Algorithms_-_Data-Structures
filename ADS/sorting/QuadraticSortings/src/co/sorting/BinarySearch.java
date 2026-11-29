@@ -4,7 +4,6 @@ import java.util.Scanner;
 
 public class BinarySearch {
 	private static int passes;
-	
 	private static int binarySearch(int[] data, int searchNum) {
 		passes = 0;
 		int minIndex = 0;
@@ -16,12 +15,16 @@ public class BinarySearch {
 			if (searchNum == data[midIndex]) {
 				return midIndex;
 			}
+			
 			if (searchNum > data[midIndex]) {
 				minIndex = midIndex + 1;
-			} else {
+			} 
+			
+			else {
 				maxIndex = midIndex - 1;
 			}
 		}
+		
 		return -1;
 	}
 
@@ -30,7 +33,6 @@ public class BinarySearch {
 		for(int i=0; i<data.length; i++) {
 			data[i] = i;
 		}
-		
 
 		int num = readInt("Enter a number to search: ");
 		int index = binarySearch(data, num);
