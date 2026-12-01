@@ -22,7 +22,7 @@ public class CircularQueueUsingArray {
             System.out.println("3. Peek");
             System.out.println("4. Display");
             System.out.println("5. Exit");
-            System.out.println("****************************************");
+            System.out.println("******************************************");
 
             System.out.print("Enter your choice: ");
             int choice = sc.nextInt();
