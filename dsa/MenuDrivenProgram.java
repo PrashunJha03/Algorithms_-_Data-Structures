@@ -119,7 +119,7 @@ public class MenuDrivenProgram {
 
 		                case 5:
 		                 
-		                    System.out.println("Program Closedassaasasdasaasaasaasaasaassaassasaasaasaasaasaasaasasasasa.");
+		                    System.out.println("Program Closed.");
 		                    sc.close();
 		                    return;
 
