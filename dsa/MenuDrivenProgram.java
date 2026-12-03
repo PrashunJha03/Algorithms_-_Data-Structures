@@ -69,7 +69,6 @@ public class MenuDrivenProgram {
 		                            for (int i = pos - 1; i < count - 1; i++) {
 		                                arr[i] = arr[i + 1];
 		                            }
-
 		                            count--;
 
 		                            System.out.println("Element deleted successfully.");
