@@ -3,6 +3,7 @@ package co.linkedlist;
 class Node {
     int data;
     Node next;
+    
     // Constructor
     Node(int data) {
         this.data = data;
